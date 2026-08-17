@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Baruch Cafe — Coffee, Conversations, Comfort</title>
+<meta name="description" content="THE BARUCH CAFE — Coffee worth slowing down for. Coffee, Conversations, Comfort.">
+<link rel="icon" href="assets/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="grain"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-content">
+    <div class="loader-logo"><img src="assets/logo.jpeg" alt="The Baruch Cafe"></div>
+    <p class="loader-text">The Baruch Cafe</p>
+    <div class="loader-bar-track"><div class="loader-bar-fill" id="loaderBar"></div></div>
+  </div>
+</div>
+
+<div id="scrollProgress"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-badge"><img src="assets/logo.jpeg" alt="TBC"></div>
+      <div class="nav-logo-text">The Baruch Cafe<span>Coffee &middot; Conversations &middot; Comfort</span></div>
+    </div>
+    <div class="nav-links">
+      <a href="#hero-pin">Home</a>
+      <a href="#cafe-experience">Our Story</a>
+      <a href="#showcase">Coffee</a>
+      <a href="#menu">Menu</a>
+      <a href="#final-cta" class="nav-cta">Visit</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= PINNED CINEMATIC SEQUENCE ================= -->
+<section class="scroll-animation" id="hero-pin">
+  <div class="scroll-sticky">
+    <canvas id="frameCanvas"></canvas>
+    <div class="pin-grid"></div>
+    <div class="pin-vignette"></div>
+
+    <div class="pin-content">
+
+      <!-- Hero copy -->
+      <div class="pin-hero" id="pinHero">
+        <div class="eyebrow">The Baruch Cafe</div>
+        <h1>
+          <span class="line"><span>Coffee</span></span>
+          <span class="line"><span>worth slowing</span></span>
+          <span class="line"><span>down for.</span></span>
+        </h1>
+        <p>Small-batch roasts, unhurried mornings, and a cup built for the conversation that follows.</p>
+      </div>
+
+      <div class="scroll-hint"><div class="stem"></div><span>Scroll</span></div>
+
+      <!-- Brand triad -->
+      <div class="pin-triad" id="pinTriad">
+        <div class="word" data-word="0">Coffee.</div>
+        <div class="word" data-word="1">Conversations.</div>
+        <div class="word" data-word="2">Comfort.</div>
+      </div>
+
+      <!-- Craft heading -->
+      <div class="pin-craft-heading" id="craftHeading">
+        <div class="eyebrow">The Craft</div>
+        <h2>Crafted in every pour.</h2>
+      </div>
+
+      <!-- Annotation cards -->
+      <div class="annotation-card" data-show="0.145" data-hide="0.295">
+        <div class="card-number">01 — Ice</div>
+        <div class="card-title">Cracked, not crushed.</div>
+        <div class="card-rule"></div>
+        <div class="card-desc">Hand-cracked ice, dropped slow, so it cools without watering the pour down.</div>
+      </div>
+
+      <div class="annotation-card" data-show="0.295" data-hide="0.445">
+        <div class="card-number">02 — Espresso</div>
+        <div class="card-title">A double shot, pulled right.</div>
+        <div class="card-rule"></div>
+        <div class="card-desc">Single-origin beans, roasted in small batches, pulled to a rich, unhurried crema.</div>
+      </div>
+
+      <div class="annotation-card" data-show="0.445" data-hide="0.595">
+        <div class="card-number">03 — Milk</div>
+        <div class="card-title">Poured, never rushed.</div>
+        <div class="card-rule"></div>
+        <div class="card-desc">Fresh milk folded in at the edge of the glass, layering rather than mixing.</div>
+      </div>
+
+      <div class="annotation-card" data-show="0.595" data-hide="0.76">
+        <div class="card-number">04 — The Finish</div>
+        <div class="card-title">Where it all comes together.</div>
+        <div class="card-rule"></div>
+        <div class="card-desc">Ice, espresso and milk settle into one another — the ritual, complete.</div>
+      </div>
+
+      <!-- Final reveal -->
+      <div class="pin-final" id="pinFinal">
+        <h2>Meet your <em>new ritual.</em></h2>
+        <p>The Baruch Cafe — Coffee &middot; Conversations &middot; Comfort</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PHILOSOPHY ================= -->
+<section id="philosophy">
+  <p class="phil-line">Slow down.</p>
+  <p class="phil-line">Take a sip.</p>
+  <p class="phil-line">Stay a little longer.</p>
+</section>
+
+<!-- ================= CAFE EXPERIENCE ================= -->
+<section id="cafe-experience">
+  <div class="experience-grid">
+    <div class="experience-copy reveal">
+      <div class="eyebrow">The Cafe</div>
+      <h2>A room built for lingering.</h2>
+      <p>Warm timber, low light, and the quiet hum of conversation — The Baruch Cafe is a space designed to slow you down, one pour at a time. Every seat is a good seat. Every cup is worth the wait.</p>
+      <div class="experience-list">
+        <div><b>Mon &ndash; Fri</b> 7:00 AM &ndash; 9:00 PM</div>
+        <div><b>Sat &ndash; Sun</b> 8:00 AM &ndash; 10:00 PM</div>
+        <div><b>Free</b> Wi-Fi &amp; window seating</div>
+      </div>
+    </div>
+    <div class="experience-visual reveal reveal-delay-2">
+      <img src="frames/frame_0098.jpg" alt="The Baruch Cafe drink">
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRODUCT SHOWCASE ================= -->
+<section id="showcase">
+  <div class="eyebrow reveal">Signature Serve</div>
+  <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:0;">The Baruch Iced Latte</h2>
+  <div style="position:relative; display:flex; justify-content:center;">
+    <div class="showcase-glow"></div>
+    <div class="showcase-frame reveal reveal-delay-2">
+      <img src="frames/frame_0104.jpg" alt="The Baruch Cafe signature drink">
+    </div>
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<section id="menu">
+  <div class="eyebrow reveal" style="text-align:center;">On The Menu</div>
+  <h2 class="section-title reveal reveal-delay-1">A short, considered list.</h2>
+
+  <div class="menu-tabs reveal reveal-delay-2">
+    <button class="menu-tab active" data-tab="coffee">Coffee</button>
+    <button class="menu-tab" data-tab="signatures">Signatures</button>
+    <button class="menu-tab" data-tab="coldbrews">Cold Brews</button>
+    <button class="menu-tab" data-tab="desserts">Desserts</button>
+  </div>
+
+  <div class="menu-panels">
+    <div class="menu-panel active" id="panel-coffee">
+      <div class="menu-item"><div><div class="menu-item-name">Espresso</div><div class="menu-item-desc">A tight, syrupy double shot — the house standard.</div></div><div class="menu-item-price">₹150</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Cappuccino</div><div class="menu-item-desc">Equal parts espresso, steamed milk and microfoam.</div></div><div class="menu-item-price">₹220</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Flat White</div><div class="menu-item-desc">Velvety, tighter foam, double ristretto shot.</div></div><div class="menu-item-price">₹240</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Pour Over</div><div class="menu-item-desc">Single-origin, brewed to order, tasting notes on request.</div></div><div class="menu-item-price">₹260</div></div>
+    </div>
+    <div class="menu-panel" id="panel-signatures">
+      <div class="menu-item"><div><div class="menu-item-name">The Baruch Signature</div><div class="menu-item-desc">Our house pour — ice, espresso, milk, layered slow.</div></div><div class="menu-item-price">₹320</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Cardamom Cortado</div><div class="menu-item-desc">Espresso, warm spice, equal parts steamed milk.</div></div><div class="menu-item-price">₹280</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Honey Oat Latte</div><div class="menu-item-desc">Oat milk, wild honey, double espresso.</div></div><div class="menu-item-price">₹300</div></div>
+    </div>
+    <div class="menu-panel" id="panel-coldbrews">
+      <div class="menu-item"><div><div class="menu-item-name">Classic Cold Brew</div><div class="menu-item-desc">Steeped 18 hours, served long over ice.</div></div><div class="menu-item-price">₹260</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Iced Latte</div><div class="menu-item-desc">Double espresso, cold milk, cracked ice.</div></div><div class="menu-item-price">₹280</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Nitro Brew</div><div class="menu-item-desc">Cascading, cream-topped, served straight up.</div></div><div class="menu-item-price">₹300</div></div>
+    </div>
+    <div class="menu-panel" id="panel-desserts">
+      <div class="menu-item"><div><div class="menu-item-name">Basque Burnt Cheesecake</div><div class="menu-item-desc">Scorched top, soft centre, served warm.</div></div><div class="menu-item-price">₹280</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Dark Chocolate Torte</div><div class="menu-item-desc">Flourless, bitter-sweet, sea salt finish.</div></div><div class="menu-item-price">₹260</div></div>
+      <div class="menu-item"><div><div class="menu-item-name">Cardamom Bun</div><div class="menu-item-desc">Laminated dough, warm spice, baked daily.</div></div><div class="menu-item-price">₹180</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section id="final-cta">
+  <div class="cta-bg-frame"><img src="frames/frame_0106.jpg" alt=""></div>
+  <div class="cta-content">
+    <h2 class="reveal">Come for the coffee.<br><em>Stay for the conversation.</em></h2>
+    <div class="cta-divider"></div>
+    <div class="cta-brand reveal reveal-delay-1">The Baruch Cafe</div>
+    <div class="cta-tagline reveal reveal-delay-1">Coffee &middot; Conversations &middot; Comfort</div>
+    <a href="#" class="btn-primary reveal reveal-delay-2">Visit The Cafe</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-badge"><img src="assets/logo.jpeg" alt="TBC"></div>
+  <div class="footer-name">The Baruch Cafe</div>
+  <div class="footer-links">
+    <a href="#hero-pin">Home</a>
+    <a href="#cafe-experience">Our Story</a>
+    <a href="#menu">Menu</a>
+    <a href="#final-cta">Visit</a>
+  </div>
+  <p class="footer-copy">&copy; 2026 The Baruch Cafe. All rights reserved. &mdash; Demo build.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
